@@ -1,2 +1,1 @@
-# weather-tracker
-Lesson 13: From Projects to a Github Portfolio - For Oslo, Norway
+This project is a Python weather tracker that compares five years of historical August temperatures in Yosemite (August 1–14, 2021–2025) with a live 7-day forecast. I built it to help plan camping trips by checking whether upcoming temperatures are typical, unusually warm, or unusually cold compared to past years, and to practice building a public data science project on GitHub. It pulls daily maximum and minimum temperature data from the free Open-Meteo API, processes it with pandas, and saves the results as CSV files (historical_weather.csv and forecast_weather.csv).
